@@ -1320,6 +1320,10 @@
       p {
         margin-block: 0;
       }
+
+      ul {
+        margin-block: 1em;
+      }
     }
 
     div {
