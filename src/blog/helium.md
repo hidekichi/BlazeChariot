@@ -2,7 +2,7 @@
 title: EdgeだとかBraveだとかで迷ってるならこれで行こう！Heliumが全て解決
 description: ブラウザにAIの内蔵はいらないし、無駄な情報は送られたくもない。閲覧を邪魔する広告は不要だからブロックして欲しい。だからシンプルで無駄がないHeliumだ
 date: 2025-12-30
-update: 2026-06-21
+update: 2026-12-01
 category:
   - blog
 tags:
@@ -11,6 +11,7 @@ images:
   - ../img/helium_toppage.avif
   - ../img/helium_split_view.avif
   - ../img/heliun_bang.avif
+  - ../img/helium-layout.avif
 layout: post.njk
 permalink: /blog/{{ page.fileSlug }}/
 ---
@@ -80,6 +81,14 @@ Manifest V3では、拡張機能のuBlock Originフル版がChromeで使えな�
 アドレスバーに`helium://flags/`と入力してアクセスし、`helium-cat-ui`を検索し、`Enabled`にします。すると元よりももっと超コンパクトなUIモード(CAT layout)になります。
 タブとアドレスパーが一体化して画面スペースが最大化。
 
+<div class="border-1 border-amber-800 p-4">
+
+2026年12月1日現在、これらは設定の外観と動作 → レイアウトで選べるようになっています。
+
+![helium-layout](../img/helium-layout.avif)
+
+</div>
+
 アドレスバーに`helium://settings/performance`でアクセス。設定のメモリーセイバーをMaximum memory savingsに設定。RAM使用量がさらに減り、長時間タブを開きっぱなしでも軽快に。
 
 #### オススメの拡張機能
@@ -95,7 +104,21 @@ Heliumはブロートゼロなので、必要に応じて追加が鉄則。
 
 Youtubeをよく見るのであれば、広告削除をONにすると対策されているので動画が再生されないかも知れませんがそれ以外の不要な見た目や機能を非表示にしたりするのに便利な[UnTrap](https://chromewebstore.google.com/detail/untrap-for-youtube/enboaomnljigfhfjfoalacienlhjlfil?hl=ja)はとても便利です。
 
+<div class="border-1 border-amber-800 p-4">
+
+記事を書いた当時はUnTrapも便利でした。しかし有料サービス版が登場した重要な設定がそちらに移行したため、2026年12月1日現在、私は回帰して[Enhancer for YouTube™](https://chromewebstore.google.com/detail/enhancer-for-youtube/ponfpcnoihfmfllpaingbgckeeldkhle?hl=ja)が良いのではないかと思います。
+ついでに不要なチャンネルなどをブロックするのであれば[YTBlock - Block any content from YouTube™](https://chromewebstore.google.com/detail/ytblock-block-any-content/nedcanggplmbbgmlpcjiafgjcpdimpea?hl=ja)がコラボ動画の複数人登録があるチャンネルもブロックできるので便利ではないかと思います。
+
+</div>
+
 あと入れるとしたらWebサイトを自身の簡単なcssで改造できる[Stylus](https://chromewebstore.google.com/detail/stylus/clngdbkpkpeebahjckkjfobafhncgmne?hl=ja)やマウスジェスチャーで[crxMouse Chrome](https://chromewebstore.google.com/detail/crxmouse-chrome-gestures/jlgkpaicikihijadgifklkbpdajbkhjo?hl=ja)や[Circle Mouse Gestures](https://chromewebstore.google.com/detail/circle-mouse-gestures-pie/kkknhbbfjlibfjagilggkcelmcobgefa?hl=ja)も良いかと思います。
+
+<div class="border-1 border-amber-800 p-4">
+
+crxMouse Chromeがなんかイマイチになったような気がするので、2026年12月1日現在、[FlowMouse - マウスジェスチャー](https://chromewebstore.google.com/detail/flowmouse-mouse-gestures/fnldhkfidchnjiokpoemdhoejmaojkgp?hl=ja)を個人的に使用しています。
+
+</div>
+
 なるべく厳選して入れすぎないように注意して下さい。
 
 ### Windowsでのアップデートについて
@@ -198,20 +221,27 @@ HeliumはBraveがたどってきた「プライバシー重視だが多機能化
 
 巷では、ChromeかFirefoxかで論争が起こりますが、するとだいたいbraveがあるじゃないか、Edgeで十分という人が現れます。しかし、個人的にはChrome系はHeliumが代表で、Helium vs Firefox と言う対立であるべきだと思います。
 
-Firefoxの意義は、Google一社の独占を阻む唯一の主要な独自エンジンで、Webの多様性を守るために価値があります。
+Firefoxの意義は、Google一社の独占を阻む現在唯一の主要な独自エンジン((Ladybirdがα版になったため現時点ではと追記))で、Webの多様性を守るために価値があります。
 Heliumの意義は、Chromiumベースでありながら、Googleの追跡コードやBraveのような収益化機能（ブロート）を完全に排除した「最も誠実なフォーク」であることです。
 この議論は、「エンジンが違えばいいのか（Firefox）」、それとも「余計な機能や通信が一切ないことが正義か（Helium）」という、プライバシーの定義を問うものになります。
 
-Braveが論争の主役になれない理由としては、収益モデルの存在があり、仮想通貨（BAT）や独自の広告配信、VPN販売など、ブラウザ自体が「ビジネス」になっています。更にAIやウォレットなどが「ブロート」化しており、これを嫌う層にとっては「Chromeの代わりにはなっても、究極のブラウザではない」と見なされます。
+Braveが論争の主役になれない理由としては、収益モデルの存在があり、仮想通貨（BAT）や独自の広告配信、VPN販売など、ブラウザ自体が「ビジネス」になっています。
+更にAIやウォレットなどが「ブロート」化しており、これを嫌う層にとっては「Chromeの代わりにはなっても、究極のブラウザではない」と見なされます。
 
 これを踏まえて、「Braveがあるじゃないか」という介入は、利便性や機能性を求める一般的な回答であるわけですが、「ブラウザはユーザーに代わって余計なことをすべきではない」という哲学に立つならば、Helium（究極の引き算）か、Firefox（独立した選択肢）かという議論こそが、真にインターネットの未来を考える人たちの論争にふさわしいと言えるでしょう。
 
-足していくのは機能拡張で良いのです。そのためのものです。引いていくことが大事であって、OSにしろソフトにしろシンプルであって思ったことが思うようにできることが大事ではないでしょうか？ファイルを右クリックしたら出てくるメニューはシンプルかつ効率的であるべきです。決して機能を上乗せして不便にすることではないと思います。
+足していくのは機能拡張で良いのです。そのためのものです。引いていくことが大事であって、OSにしろソフトにしろシンプルであって思ったことが思うようにできることが大事ではないでしょうか？
+ファイルを右クリックしたら出てくるメニューはシンプルかつ効率的であるべきです。決して機能を上乗せして不便にすることではないと思います。
 
 私がHeliumを勧める理由はこういう所です。
 
-そして、2026年、新しいWebエンジンを積んだブラウザが生まれます。名前は**Ladybird**。最初のアルファ版がリリースされます。2027年にベータ版が出て、一般的に出回るのは2028年になると予想されています。
-これは`LibWeb`と言う新しいレンダリングエンジンと、`LibJS`と言う新しいJavaScriptエンジンを全てゼロから新しく作られる第4のエンジンのブラウザです。ブロートゼロを体現する非営利モデルであり、収益化の否定をし、寄付とスポンサー（CloudflareやGitHub創設者など）によってのみ支えられている純粋なブラウザでMozillaと同様に非営利団体「Ladybird Browser Initiative」によって運営されます。
+そして、<u>2026年、新しいWebエンジンを積んだブラウザが生まれます</u>。名前は**Ladybird**。最初のアルファ版がリリースされます(2026年11月にα版がリリースされました。macOSとLinuxのみのリリース)。
+2027年にベータ版が出て、一般的に出回るのは2028年になると予想されています。
+
+α版が出たので記事を書きました → [ブラウザ第四勢力Ladybirdがついにα版に](/blog/ladybird-alpha-arrives/)
+
+これは`LibWeb`と言う新しいレンダリングエンジンと、`LibJS`と言う新しいJavaScriptエンジンを全てゼロから新しく作られる第4のエンジンのブラウザです。
+ブロートゼロを体現する非営利モデルであり、収益化の否定をし((Braveが開発した、adblock-rustが搭載されているということです))、寄付とスポンサー（CloudflareやGitHub創設者など）によってのみ支えられている純粋なブラウザでMozillaと同様に非営利団体「Ladybird Browser Initiative」によって運営されます。
 
 Ladybirdは、多くのユーザーが理想としながらも実現が困難だった領域に挑んでいます。Ladybirdが登場することで、
 
@@ -221,16 +251,18 @@ Ladybirdは、多くのユーザーが理想としながらも実現が困難だ
 
 というような対立の構造になります。
 
-AIブラウザがどうなるかにもよりますが、基本的にコストがかかるため、そのコストの維持のためどうしても収益が必要になります。なのでAIブラウザが入り込んでくるとそれは議論の軸がぶれはじめて、ブラウザどうのよりもAIを使用するためのコストをどうするか、AIの小型化やデータ共有のビジネスモデルの話になっていきそうなのでブラウザ自体の議論ではなくなります。なのでここでは割愛します。
+AIブラウザがどうなるかにもよりますが、基本的にコストがかかるため、そのコストの維持のためどうしても収益が必要になります。
+なのでAIブラウザが入り込んでくるとそれは議論の軸がぶれはじめて、ブラウザどうのよりも、AIを使用するためのコストをどうするか、AIの小型化やデータ共有のビジネスモデルの話になっていきそうなのでブラウザ自体の議論ではなくなります。なのでここでは割愛します。
 
-優秀なブラウザとはなにかを議論する時、結局のところ、最も重要な問いは「そのブラウザは誰のために動いているか」ではないでしょうか？
+優秀なブラウザとはなにかを議論する時、結局のところ、最も重要な問いは<u>そのブラウザは誰のために動いているか</u>ではないでしょうか？
 
 - 開発企業の収益のために動いているのか
 - ユーザーの意志のために動いているのか
 
-もし使用する人が「ブラウザはユーザーの手足であるべきだ」と考えるなら、HeliumやLadybirdのような「ブロートゼロ」で「独立したエンジン」を目指すものが、究極の優秀なブラウザになります。一方で、「ブラウザはWeb体験を最大化するサービスだ」と考えるなら、最新AIを統合した多機能ブラウザが最も優秀に見えるでしょう。この「哲学の不一致」を認識することこそが、議論を深めるための出発点になるでしょう。
+もし使用する人が<u>ブラウザはユーザーの手足であるべきだ</u>と考えるなら、HeliumやLadybirdのような「ブロートゼロ」で「独立したエンジン」を目指すものが、究極の優秀なブラウザになります。
+一方で、<u>ブラウザはWeb体験を最大化するサービスだ</u>と考えるなら、最新AIを統合した多機能ブラウザが最も優秀に見えるでしょう。
 
-それらは別のポジションにあるのだと思います。例えば、道路を走るのに車にするかバイクにするかみたいな。
+この「哲学の不一致」を認識することこそが、議論を深めるための出発点になるでしょう。それらは別のポジションにあるのだと思います。例えば、道路を走るのに車にするかバイクにするかみたいな。
 個人的にはどっちも使えばいいじゃないと言うのが答えです。しかし、バイク(ユーザーの意志のために動いているのか)でのブラウザの話になれば、現在一番のおすすめはHeliumです。
 
 {ytp::https://youtu.be/FzVfBL282SE::Helium ブラウザの台頭 - Firefox さん、ごめんなさい...}
