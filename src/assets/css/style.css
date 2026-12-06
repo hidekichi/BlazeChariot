@@ -370,6 +370,10 @@
     & + p {
       margin-block: var(--padding-m) !important;
     }
+
+    .highlight-line-active {
+      background-color: oklch(0.75 0.19 225.65 / 0.15);
+    }
   }
 
   code[class^="language-"] {

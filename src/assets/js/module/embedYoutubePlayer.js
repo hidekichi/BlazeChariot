@@ -33,7 +33,7 @@ export function embbedYoutubePlayer() {
 		pickupID = pickupID.split('&')[0].split('?')[0].split('#')[0];
 
 		const uId = randobet(6);
-		// <iframe src="https://www.youtube.com/embed/7BAj3TiAJmU?si=bx0rtK_XIP8Q7TNi" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+		// <iframe width="560" height="315" src="https://www.youtube.com/embed/Nje9imqs38E?si=G7FprIcSBVTZjCpS" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 		convertIframe = `<iframe id='${uId}' class='mv_hidden' data-src='${iframeSrc + pickupID}' frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>`;
 
 		getThumb = `//i.ytimg.com/vi/${pickupID}/mqdefault.jpg`;
