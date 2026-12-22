@@ -4,7 +4,12 @@
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 	<title>{% if title %}{{ title }}{% else %}BlazeChariot{% endif %}</title>
-	<!--<link rel="stylesheet" href="/assets/css/style.css">-->
+	{% if eleventy.env.runMode == "serve" %}
+	<script type="module" src="http://localhost:5173/@vite/client"></script>
+	<link rel="stylesheet" href="http://localhost:5173/src/assets/css/style.css" />
+	{% else %}
+	<link rel="stylesheet" href="/assets/css/style.css" />
+	{% endif %}
 
 	<meta name="google-site-verification" content="xa6weg4F-oSHqFFa2cO3OXTDQwNXkD4r7_UVEdWW2F4" />
 	<meta name="msvalidate.01" content="7321A9FC815E38B388EF7112CEBCA1B0" />
@@ -22,11 +27,11 @@
 	<meta property="og:url" content="{{ site.url }}{{ page.url }}">
 	<meta property="og:type" content="website">
 	<meta property="og:title" content="{% if title %}{{ title }}{% else %}BlazeChariot{% endif %}">
-	<meta property="og:image" content="{% if cover %}{{ site.name }}{{ page.url | url }}{{ cover }}{% else %}{{ site.url }}/opengraph-cover.jpg{% endif %}" />
+	<meta property="og:image" content="{% if cover %}{{ site.url }}{{ page.url | url }}{{ cover }}{% else %}{{ site.url }}/opengraph-cover.jpg{% endif %}" />
 	<meta property="og:description" content="{% if description %}{{ description }}{% else %}BlazeChariotはギター初心者のためにとブログのサイトです。11tyで作りました。{% endif %}" />
 	<meta property="og:site_name" content="{{ site.name }}">
 	<meta property="og:locale" content="ja_JP">
 
 	<!-- Twitter -->
-	<meta property="twitter:image" content="{% if cover %}{{ site.name }}{{ page.url | url }}{{ cover }}{% else %}{{ site.url }}/opengraph-cover.jpg{% endif %}" />
+	<meta property="twitter:image" content="{% if cover %}{{ site.url }}{{ page.url | url }}{{ cover }}{% else %}{{ site.url }}/opengraph-cover.jpg{% endif %}" />
 	<meta name="twitter:card" content="summary_large_image" />

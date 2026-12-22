@@ -124,7 +124,11 @@
 
 	<div id="custom-tooltip"></div>
 
+	{% if eleventy.env.runMode == "serve" %}
+	<script type="module" src="http://localhost:5173/src/assets/js/scripts.js"></script>
+	{% else %}
 	<script type="module" src="/assets/js/scripts.js"></script>
+	{% endif %}
 	{% if isProduction %}
 	<script data-goatcounter="https://hidekichi.goatcounter.com/count"
         async src="//gc.zgo.at/count.js"></script>

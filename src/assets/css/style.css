@@ -2,6 +2,8 @@
 @import "./uaplus.css";
 @import "./syntax.css";
 @import "./font-settings.css";
+@source "../../";
+
 
 /* ============================================================
    @layer 構造の宣言
@@ -1240,6 +1242,7 @@
       /*padding: var(--padding-s) 0 0 var(--padding-s);*/
       padding-inline: var(--padding-s) 0;
 
+
       :where(ul, ol) {
         margin-block: var(--padding-ex-m) 0;
       }
@@ -1285,8 +1288,33 @@
     }
 
     ul {
-      list-style-type: disc;
+      & > li {
+        li {
+          list-style-type: disc;
+
+        }
+      }
     }
+
+    & > :where(ul, ol) {
+       & > li {
+        position: relative;
+
+        &::after {
+          content: "";
+          width: 1.35em;
+          height: 1.35em;
+          background-color: #292870;
+          border-radius: 50%;
+          display: block;
+          position: absolute;
+          top: 0.215em;
+          left: -1.275em;
+          z-index: -1;
+        }
+      }
+    }
+
 
     /* 画像キャプション */
     figure {
@@ -1492,7 +1520,49 @@
         }
       }
     }
-  }
+
+    & > :where(ul,ol) {
+      & > li:first-of-type,
+      & > li + li {
+          position: relative;
+
+          &:has(li)::before {
+              content: "";
+              width: 4px;
+              height: 97.5%;
+              background-color: #292870;
+              display:block;
+              position: absolute;
+              top: 1.75em;
+              left: -0.8725em;
+              z-index: -1;
+          }
+      }
+
+      & > li {
+          &::after {
+              content: "";
+              width: 1.35em;
+              height: 1.35em;
+              background-color: #292870;
+              border-radius: 50%;
+              display: block;
+              position: absolute;
+              top: 0.17em;
+              left: -1.425em;
+              z-index: -1;
+          }
+        }
+      }
+    }
+
+    & > ul {
+      & > li {
+        ::marker {
+          display: none !important;
+        }
+      }
+    }
 
   @container main (width <= 500px) {
     :where(ul, ol):not(.listR) {
@@ -2218,6 +2288,12 @@
       transform: translateY(-200%);
       text-align: center;
       top: 0;
+    }
+
+    & > li {
+      &::after {
+        display: none;
+      }
     }
 
     li {
