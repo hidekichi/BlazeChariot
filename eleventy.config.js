@@ -28,6 +28,10 @@ export default function (eleventyConfig) {
   // src のソースを直接配信するので、実コピーを作る必要がない）
   eleventyConfig.addPassthroughCopy("public");
 
+  eleventyConfig.setServerOptions({
+    domDiff: false,
+  });
+
   // -----------------------------------------------------------------
     // Whatch target
     // -----------------------------------------------------------------

@@ -325,11 +325,25 @@
 
   :where(p, :not(pre)) {
     & > code {
+      max-height: 1lh;
+      font-size: 0.9em;
+      margin-inline: 0.25em;
+      padding-inline: 0.35em !important;
+      padding-block: 0.2em 0 !important;
+      color: oklch(0.92 0.02 177.82);
+      background-color: oklch(0.28 0.06 236.06) !important;
+      display: inline-flex;
+      text-box-edge: text;
+      text-box-trim: trim-both;
+      align-items: center;
+      box-shadow: 0px 0px 2px hsl(187.32deg 43.72% 58.41%);
+      border-radius: 4px !important;
+      border-color: #1a1a1a;
+
+      /*
       text-box: trim-both cap alphabetic;
       margin: 0 4px;
-      /*background: var(--code-background) !important;*/
       color: var(--code-color);
-      /*padding: 0 var(--padding-ex-xs) 0 !important;*/
       padding-inline: var(--padding-ex-s);
       font-size: 0.825em;
       --code-space: 0.04em;
@@ -339,7 +353,9 @@
       line-height: inherit;
       height: calc(1lh - var(--code-space));
       position: relative;
+      */
 
+      /*
       &::before {
         content: "";
         display: block;
@@ -348,12 +364,14 @@
         height: 100%;
         place-content: center;
         background: var(--code-background) !important;
+        background-color: #fff !important;
         box-shadow: 0px 0px 2px hsl(216.6, 100%, 58.2%);
         border-radius: 2px;
         border-color: #1a1a1a;
         isolation: isolate;
         z-index: -1;
       }
+      */
     }
   }
   /* pluginの関係で!important必須 */
@@ -1243,12 +1261,12 @@
       padding-inline: var(--padding-s) 0;
 
 
-      :where(ul, ol) {
-        margin-block: var(--padding-ex-m) 0;
+      & :where(ul, ol) {
+          margin-block: var(--padding-ex-m) 0;
       }
 
       li {
-        margin: 0 0 var(--padding-ex-m);
+        margin-block: 0 var(--padding-ex-s);
         margin-left: var(--padding-ex-xs);
         padding-left: var(--padding-ex-xs); /*0.5em;*/
         line-height: 1.7;
@@ -1258,7 +1276,7 @@
         }
 
         li {
-          margin-bottom: var(--padding-xs);
+          margin-block: var(--padding-ex-m);
           font-size: 0.925em;
 
           &:last-of-type {
@@ -1285,6 +1303,16 @@
 
     ol {
       list-style-type: decimal;
+
+      &::marker {
+        font-size: 0.9em;
+      }
+
+      li {
+        &::marker {
+          list-style-type: disc;
+        }
+      }
     }
 
     ul {
@@ -1309,7 +1337,7 @@
           display: block;
           position: absolute;
           top: 0.215em;
-          left: -1.275em;
+          left: -1.2em;
           z-index: -1;
         }
       }
