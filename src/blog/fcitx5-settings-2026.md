@@ -246,29 +246,29 @@ GnomeはIBusとの統合が非常に強力なため、fcitx5を使用する場�
 1) Flatpakにある[Extension Manager](https://flathub.org/ja/apps/com.mattjakeman.ExtensionManager)を導入
 2) Extension Managerから該当の拡張機能を導入する
 
-という手順の方が今後拡張機能を探すのも何かと便利になります。
+    という手順の方が今後拡張機能を探すのも何かと便利になります。
 
-<div>
+    <div>
+    
+    ![ExtensionManagerでkimpanelを検索](../img/input_panel_flatpak_extension_manager_1.avif)![ExtensionManagerでkimpanelを導入](../img/input_panel_flatpak_extension_manager_2.avif)
+    {class="grid grid-cols-1 md:grid-cols-2 auto-rows-auto"}
+    
+    </div>
 
-![ExtensionManagerでkimpanelを検索](../img/input_panel_flatpak_extension_manager_1.avif)![ExtensionManagerでkimpanelを導入](../img/input_panel_flatpak_extension_manager_2.avif)
-{class="grid grid-cols-1 md:grid-cols-2 auto-rows-auto"}
+    上記画像のような感じで導入できるExtension Managerのインストール方法は、
 
-</div>
-
-上記画像のような感じで導入できるExtension Managerのインストール方法は、
-
-1. Flatpakでインストール(初めて導入する場合、既に導入済みなら不要)
-
-   ```bash
-   flatpak install flathub com.mattjakeman.ExtensionManager
-   ```
-
-   - Ubuntu/Fedoraなどではgnome-shell-extension-managerパッケージもあるが、Flatpak版の方が最新で安定しやすい
-   - 「ソフトウェアの追加と削除」アプリからでも可能。Gnome純正の同アプリでExtension Managerを検索したらインストールはFlatpakになっていますのでGUIで導入できます
-
-2. Extension Managerを起動 → `Browse(検索)タブ`で「**kimpanel**((おそらく KDE Input Method Panelだろうかと))」または「**Input Method Panel**」を検索(上記最初の画像)
-3. インストール → 有効化(上記最後の画像)
-4. Gnomeのログアウト → ログイン
+    1. Flatpakでインストール(初めて導入する場合、既に導入済みなら不要)
+    
+       ```bash
+       flatpak install flathub com.mattjakeman.ExtensionManager
+       ```
+    
+       - Ubuntu/Fedoraなどではgnome-shell-extension-managerパッケージもあるが、Flatpak版の方が最新で安定しやすい
+       - 「ソフトウェアの追加と削除」アプリからでも可能。Gnome純正の同アプリでExtension Managerを検索したらインストールはFlatpakになっていますのでGUIで導入できます
+    
+    2. Extension Managerを起動 → `Browse(検索)タブ`で「**kimpanel**((おそらく KDE Input Method Panelだろうかと))」または「**Input Method Panel**」を検索(上記最初の画像)
+    3. インストール → 有効化(上記最後の画像)
+    4. Gnomeのログアウト → ログイン
 
 - Flatpak版Fcitx5を使っている場合、IME自体をFlatpakで入れているとIMモジュールがホストに届かないので、fcitx5はネイティブインストール((パッケージマネージャーあるいはそれらGUI版から導入する事))推奨。Kimpanelはシェル拡張なので影響なし
 
@@ -289,8 +289,9 @@ GnomeはIBusとの統合が非常に強力なため、fcitx5を使用する場�
 
 KDEはfcitx5と<u>最も相性が良い環境</u>です。Wayland-onlyの宣言もしており、X11は廃止していくことが現実味を帯びてきていますが、X11のアプリが動かなくなるということはなく、`XWayland`という互換レイヤーがバックグラウンドで動作し、古いアプリの描画をWayland上で肩代わりします。
 
+
 1. fcitx5をあらかじめインストールしておく
-   - いわゆる`fcitx5-configtool`もPlasmaの設定から操作できるので起動させる必要はありません。
+    - いわゆる`fcitx5-configtool`もPlasmaの設定から操作できるので起動させる必要はありません。
 2. システム設定の「仮想キーボード」項目から「Fcitx5」を選択する
 
 ![fcitx5の選択](../img/plasma_virtual_keyboard.avif)

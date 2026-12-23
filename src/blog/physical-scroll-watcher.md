@@ -51,7 +51,7 @@ MdNを見ると、[scrollend イベント](https://developer.mozilla.org/ja/docs
 
 <span class="pb-0 text-2xl text-sky-400">AIの解説</span>
 
-<div class="border-2 !mt-2 p-4 border-sky-400">
+<div class="border-2 !mt-2 p-8 border-sky-400">
 
 1. 微小なノイズ（チャタリング）の自動吸収
     - スマホのスクロールや指の震えで、下スクロール中に一瞬だけ 1px 上に戻るようなノイズ（微振動）が混ざることがあります。前の値をそのまま比較するとここで「上向き！」と誤検知しますが、遅れて追従する四角形（B）は大きな流れ（A）に引っ張られている最中なので、一瞬の小刻みな揺れを完全に無視（吸収）できます。

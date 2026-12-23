@@ -1253,95 +1253,138 @@
     }
 
     /* リスト */
-    :where(ul, ol) {
-      /*font-size: 15px;*/
-      /*margin-bottom: var(--padding-m);*/ /*1.7rem;*/
-      margin-block-start: var(--padding-l);
-      /*padding: var(--padding-s) 0 0 var(--padding-s);*/
-      padding-inline: var(--padding-s) 0;
+    --list-mark-color: #292870;
+    --circle-size: 1.3em;
+    --circle-left: -1.4em;
+    --circle-top: 0.2em;
+    --bar-size: 0.2em;
+    --bar-left: -0.9em;
 
+    & > :where(ol, ul) {
 
-      & :where(ul, ol) {
-          margin-block: var(--padding-ex-m) 0;
-      }
+      margin-block: 2em;
+      padding-inline-start: 2em;
+      overflow: hidden;
 
-      li {
-        margin-block: 0 var(--padding-ex-s);
-        margin-left: var(--padding-ex-xs);
-        padding-left: var(--padding-ex-xs); /*0.5em;*/
-        line-height: 1.7;
+     & > li {
+       font-size: 1em;
+        position: relative;
+        margin-inline-start: 0em;
+        padding-inline-start: 0.5em;
 
-        &::marker {
-          color: var(--maker-color);
+        &:not(:has(:where(ol,ul))) {
+          &::before {
+            content: "";
+            width: var(--circle-size);
+            height: var(--circle-size);
+            background-color: var(--list-mark-color);
+            border-radius: 50%;
+            display: block;
+            position: absolute;
+            top: var(--circle-top);
+            left: var(--circle-left);
+            z-index: -2;
+          }
+
+          &::after {
+            content: "";
+            background-color: var(--list-mark-color);
+            width: var(--bar-size);
+            height: 100%;
+            position: absolute;
+            top: 1em;
+            left: var(--bar-left);
+            z-index: -2;
+          }
+
+          &:last-of-type::after {
+            height: calc(100% - 1em);
+          }
+        }
+
+        &:has(:where(ol,ul)) {
+          font-size: 0.925em;
+
+            &::before {
+              content: "";
+              background-color: var(--list-mark-color);
+              width: var(--circle-size);
+              height: var(--circle-size);
+              border-radius: 50%;
+              display: block;
+              position: absolute;
+              top: var(--circle-top);
+              left: var(--circle-left);
+              z-index: -2;
+            }
         }
 
         li {
-          margin-block: var(--padding-ex-m);
-          font-size: 0.925em;
-
-          &:last-of-type {
-            margin-bottom: 1.6rem;
-          }
+          margin-inline-start: 1.5em;
         }
+
+        &:not(:last-of-type) {
+          margin-block-end: 1em;
+        }
+
       }
 
-      li:last-of-type {
-        margin-bottom: 0;
-      }
+      & > li li {
+        margin-block-start: 0.5em;
 
-      ul {
-        margin: 0.5rem 0 0.5rem 1rem;
-        padding: 0;
-      }
-
-      a {
-        font-weight: 600;
-        text-underline-offset: 0.25rem;
-        text-decoration-thickness: 0.1rem;
-      }
-    }
-
-    ol {
-      list-style-type: decimal;
-
-      &::marker {
-        font-size: 0.9em;
-      }
-
-      li {
-        &::marker {
-          list-style-type: disc;
+        &::before {
+          content: "";
+          background-color: var(--list-mark-color);
+          width: var(--bar-size);
+          height: 100%;
+          position: absolute;
+          left: var(--bar-left);
+          top: 1em;
+          z-index: -2;
         }
       }
     }
 
     ul {
-      & > li {
+      ul {
+        list-style-type: disc;
         li {
-          list-style-type: disc;
+          &::marker {
+            color: oklch(0.8 0.14 196.7);
+          }
+        }
+      }
 
+      ol {
+        list-style-type: decimal;
+        li {
+          &::marker {
+            color: oklch(0.8 0.14 196.7);
+          }
         }
       }
     }
 
-    & > :where(ul, ol) {
-       & > li {
-        position: relative;
+    ol {
 
-        &::after {
-          content: "";
-          width: 1.35em;
-          height: 1.35em;
-          background-color: #292870;
-          border-radius: 50%;
+      li {
+        list-style-type: decimal;
+        &::marker {
           display: block;
-          position: absolute;
-          top: 0.215em;
-          left: -1.2em;
-          z-index: -1;
+        }
+      }
+
+      ul {
+        list-style-type: disc;
+        li {
+          &::marker {
+            color: oklch(0.8 0.14 196.7);
+          }
         }
       }
     }
+
+
 
 
     /* 画像キャプション */
@@ -1549,48 +1592,7 @@
       }
     }
 
-    & > :where(ul,ol) {
-      & > li:first-of-type,
-      & > li + li {
-          position: relative;
-
-          &:has(li)::before {
-              content: "";
-              width: 4px;
-              height: 97.5%;
-              background-color: #292870;
-              display:block;
-              position: absolute;
-              top: 1.75em;
-              left: -0.8725em;
-              z-index: -1;
-          }
-      }
-
-      & > li {
-          &::after {
-              content: "";
-              width: 1.35em;
-              height: 1.35em;
-              background-color: #292870;
-              border-radius: 50%;
-              display: block;
-              position: absolute;
-              top: 0.17em;
-              left: -1.425em;
-              z-index: -1;
-          }
-        }
-      }
-    }
-
-    & > ul {
-      & > li {
-        ::marker {
-          display: none !important;
-        }
-      }
-    }
+  }
 
   @container main (width <= 500px) {
     :where(ul, ol):not(.listR) {
@@ -2319,7 +2321,8 @@
     }
 
     & > li {
-      &::after {
+      &::before,
+     &::after {
         display: none;
       }
     }
