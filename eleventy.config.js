@@ -20,6 +20,9 @@ const isServe = process.env.ELEVENTY_RUN_MODE === "serve";
 
 export default function (eleventyConfig) {
 
+  // grobal environment
+  eleventyConfig.addGlobalData("isProduction", !isServe);
+
   // CSS/JS は Vite の担当。Eleventy に監視させると編集のたびに全ページ再生成になる
   eleventyConfig.watchIgnores.add("src/assets/css/**");
   eleventyConfig.watchIgnores.add("src/assets/js/**");
