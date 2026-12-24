@@ -1,6 +1,6 @@
 ---json
 {
-	"permalink": "/public/feed.xml",
+	"permalink": "/feed.xml",
 	"eleventyExcludeFromCollections": true,
       "metadata": {
       "title": "BlazeChariot",
@@ -14,7 +14,7 @@
 }
 ---
 <?xml version="1.0" encoding="utf-8"?>
-<?xml-stylesheet href="./pretty-atom-feed.xsl" type="text/xsl"?>
+<?xml-stylesheet href="/pretty-atom-feed.xsl" type="text/xsl"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="{{ metadata.language or page.lang }}">
 	<title>{{ metadata.title }}</title>
 	<subtitle>{{ metadata.description }}</subtitle>

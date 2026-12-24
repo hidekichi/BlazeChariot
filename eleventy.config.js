@@ -87,7 +87,7 @@ export default function (eleventyConfig) {
   //eleventyConfig.addPassthroughCopy("src/assets/js");
   //eleventyConfig.addPassthroughCopy("src/assets/css");
   eleventyConfig.addPassthroughCopy("src/_plugins");
-  eleventyConfig.addPassthroughCopy("src/public/*.{txt,xsl,jpg,png,svg,json}");
+  //eleventyConfig.addPassthroughCopy("src/public/*.{txt,xsl,jpg,png,svg,json}");
 
   //eleventyConfig.addPassthroughCopy({ "src/public/**/*.css": "/assets/css" });
 
