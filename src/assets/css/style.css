@@ -163,6 +163,9 @@
 
   /* ------ タイポグラフィトークン ------ */
   :root {
+
+    text-autospace: normal;
+
     --font-base: 16px;
     --base-size: calc(var(--font-base) * 1.1);
     --scale-ratio: 1.2;
@@ -2136,6 +2139,8 @@
     background-blend-mode: darken;
 
     li {
+      line-height: 1.5;
+
       a {
         margin: 0;
 
