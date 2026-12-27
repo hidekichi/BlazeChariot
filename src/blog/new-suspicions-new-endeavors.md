@@ -2,7 +2,7 @@
 title: 新たな疑惑、新たな試み。違うRice環境（Caelestia）ではどうなのかを調べてみる
 description: Dux shellで入力系が怪しいので他の環境ではどうなのかを調査して、解決の糸口を見つけるための環境作りでCalestiaを導入してみる
 date: 2026-11-06
-update: 2026-11-13
+update: 2026-12-27
 category:
   - blog
 tags:
@@ -14,6 +14,13 @@ images:
   - ../img/caelestia_ss.avif
 permalink: /blog/{{ page.fileSlug }}/
 ---
+
+<div class="border-1 border-blue-400 p-4">
+
+2026/12/27現在のCachyOSで、Dux-shellでは全く問題がないということはありませんが、ほぼ通常利用できるまで問題解消されています。これはDuxが独自にquickshellの代替になるものを開発したからであって、それらを利用していないquickshellを使用している他のshellではおそらく問題はそのまま残っていると思われます。
+あるいは、それらとは別にOS部分で何かしらの修正が行われたのかも知れません。スリープ復帰が当初わかっていたきっかけでしたが、それ以外でも起こりうることみたいなので必ずそうだという原因がわかりませんが、現行Duxでは極微小な問題が残りつつほぼ解消されているような状態です。
+
+</div>
 
 ## Dux shell（旧Dank Material Shell）で文字入力あたりに気になる引っ掛かりがある
 

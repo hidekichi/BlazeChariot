@@ -1924,6 +1924,7 @@
       }
     }
 
+
     /* タイトル＋サムネイルのメタグリッド（デフォルト: 縦積み） */
     .title-meta {
       display: grid;
@@ -2102,6 +2103,7 @@
 
         .isUpdate {
           margin: 0 var(--padding-ex-xs) 0 0;
+          animation: flashBg 1s infinite alternate;
         }
         .separator {
           margin: 0 var(--padding-ex-xs);
@@ -3349,3 +3351,8 @@
     }
   }
 } /* end @layer utility */
+
+@keyframes flashBg {
+  0%   { color: transparent; }
+  100% { color: #3feb3b; }
+}
