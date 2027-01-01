@@ -23,6 +23,9 @@ export default function (eleventyConfig) {
   // grobal environment
   eleventyConfig.addGlobalData("isProduction", !isServe);
 
+  // 新規ファイル作成→フロントマターを書くで有効にするために、ファイルが新規作成されたらconfigを再起動させる
+  eleventyConfig.addWatchTarget("src/posts/**/*.{njk,md}", { resetConfig: true });
+
   // CSS/JS は Vite の担当。Eleventy に監視させると編集のたびに全ページ再生成になる
   eleventyConfig.watchIgnores.add("src/assets/css/**");
   eleventyConfig.watchIgnores.add("src/assets/js/**");
