@@ -2269,7 +2269,7 @@
 
   #articleList-pagination {
     .pagination {
-      list-style: none;
+      list-style: none !important;
       display: flex;
       justify-content: flex-start;
       flex-flow: row wrap;
@@ -2278,7 +2278,11 @@
       /* font-size: 14px; */
       margin-block: var(--padding-m) var(--padding-l);
 
+
       li {
+
+        list-style-type: none;
+
         &:nth-child(n + 1) {
           margin-block: 0;
           margin-inline: var(--padding-ex-xs);
